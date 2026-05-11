@@ -22,7 +22,7 @@ class PesananController extends Controller
 
         // Search by customer name
         if ($request->filled('search')) {
-            $query->where('nama_pelanggan', 'like', $request->search . '%');
+            $query->where('nama_pelanggan', 'like', '%' . $request->search . '%');
         }
 
         // Date filter

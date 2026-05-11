@@ -17,7 +17,7 @@ class ProdukController extends Controller
         $query = Produk::query();
 
         if ($request->filled('search')) {
-            $query->where('nama', 'like', $request->search . '%');
+            $query->where('nama', 'like', '%' . $request->search . '%');
         }
 
         $produks = $query->orderBy('created_at', 'desc')
@@ -61,7 +61,7 @@ class ProdukController extends Controller
             $validated['gambar'] = $request->file('gambar')->store('produk', 'public');
         }
 
-        $validated['aktif'] = $request->boolean('aktif', true);
+        $validated['aktif'] = $request->boolean('aktif');
 
         Produk::create($validated);
 
@@ -99,7 +99,7 @@ class ProdukController extends Controller
             $validated['gambar'] = $request->file('gambar')->store('produk', 'public');
         }
 
-        $validated['aktif'] = $request->boolean('aktif', true);
+        $validated['aktif'] = $request->boolean('aktif');
 
         $produk->update($validated);
 

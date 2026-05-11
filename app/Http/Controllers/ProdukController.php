@@ -17,7 +17,7 @@ class ProdukController extends Controller
         // Search filter
         if ($request->filled('search')) {
             $search = $request->search;
-            $query->where('nama', 'like', $search . '%');
+            $query->where('nama', 'like', '%' . $search . '%');
         }
 
         // Category filter
