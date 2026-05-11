@@ -5,7 +5,7 @@
 @section('content')
 <div class="success-page">
     <div class="success-card">
-        <div class="success-icon">🎂</div>
+        <div class="success-icon"><i data-lucide="check-circle" style="width:48px;height:48px;color:var(--color-primary);"></i></div>
 
         <h2>Terima kasih!</h2>
         <p>Pesanan Anda telah berhasil dikirim.</p>
@@ -42,7 +42,7 @@
         <p style="font-size:0.82rem;color:var(--color-text-muted);">Pembayaran dilakukan secara cash saat pengambilan/pengiriman.</p>
 
         <div class="success-actions">
-            <a href="{{ route('pesanan.create', $pesanan->produk) }}" class="btn btn-secondary">← Kembali ke form pemesanan</a>
+            <a href="{{ route('pesanan.create', $pesanan->produk) }}" class="btn btn-secondary"><i data-lucide="arrow-left" style="width:14px;height:14px;display:inline-block;vertical-align:middle;margin-right:4px;"></i> Kembali ke form pemesanan</a>
             <a href="{{ route('home') }}" class="btn btn-primary">Lengkap</a>
         </div>
     </div>

@@ -2,9 +2,9 @@
     <ul class="pagination">
         {{-- Previous Page Link --}}
         @if ($paginator->onFirstPage())
-            <li class="disabled"><span>←</span></li>
+            <li class="disabled"><span><i data-lucide="chevron-left" style="width:14px;height:14px;display:inline-block;vertical-align:middle;"></i></span></li>
         @else
-            <li><a href="{{ $paginator->previousPageUrl() }}" rel="prev">←</a></li>
+            <li><a href="{{ $paginator->previousPageUrl() }}" rel="prev"><i data-lucide="chevron-left" style="width:14px;height:14px;display:inline-block;vertical-align:middle;"></i></a></li>
         @endif
 
         {{-- Pagination Elements --}}
@@ -28,9 +28,9 @@
 
         {{-- Next Page Link --}}
         @if ($paginator->hasMorePages())
-            <li><a href="{{ $paginator->nextPageUrl() }}" rel="next">→</a></li>
+            <li><a href="{{ $paginator->nextPageUrl() }}" rel="next"><i data-lucide="chevron-right" style="width:14px;height:14px;display:inline-block;vertical-align:middle;"></i></a></li>
         @else
-            <li class="disabled"><span>→</span></li>
+            <li class="disabled"><span><i data-lucide="chevron-right" style="width:14px;height:14px;display:inline-block;vertical-align:middle;"></i></span></li>
         @endif
     </ul>
 @endif

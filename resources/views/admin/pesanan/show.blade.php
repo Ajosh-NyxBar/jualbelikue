@@ -6,7 +6,7 @@
 <div class="admin-card">
     <div class="admin-card-header">
         <h3>Pesanan #{{ str_pad($pesanan->id, 5, '0', STR_PAD_LEFT) }}</h3>
-        <a href="{{ route('admin.pesanan.index') }}" class="btn btn-secondary btn-sm">← Kembali</a>
+        <a href="{{ route('admin.pesanan.index') }}" class="btn btn-secondary btn-sm"><i data-lucide="arrow-left" style="width:14px;height:14px;display:inline-block;vertical-align:middle;margin-right:4px;"></i> Kembali</a>
     </div>
     <div class="admin-card-body">
         <div class="detail-grid">
@@ -46,10 +46,10 @@
                         @csrf
                         @method('PATCH')
                         <select name="status" class="status-select">
-                            <option value="pending" {{ $pesanan->status == 'pending' ? 'selected' : '' }}>⏳ Pending</option>
-                            <option value="diproses" {{ $pesanan->status == 'diproses' ? 'selected' : '' }}>🔄 Diproses</option>
-                            <option value="selesai" {{ $pesanan->status == 'selesai' ? 'selected' : '' }}>✅ Selesai</option>
-                            <option value="dibatalkan" {{ $pesanan->status == 'dibatalkan' ? 'selected' : '' }}>❌ Dibatalkan</option>
+                            <option value="pending" {{ $pesanan->status == 'pending' ? 'selected' : '' }}>Pending</option>
+                            <option value="diproses" {{ $pesanan->status == 'diproses' ? 'selected' : '' }}>Diproses</option>
+                            <option value="selesai" {{ $pesanan->status == 'selesai' ? 'selected' : '' }}>Selesai</option>
+                            <option value="dibatalkan" {{ $pesanan->status == 'dibatalkan' ? 'selected' : '' }}>Dibatalkan</option>
                         </select>
                         <button type="submit" class="btn btn-primary btn-sm">Update</button>
                     </form>
@@ -58,7 +58,7 @@
         </div>
 
         <div class="detail-label" style="margin-top:16px;">Metode Pembayaran</div>
-        <div class="detail-value"><span class="badge badge-done">💵 Cash (Bayar di Tempat)</span></div>
+        <div class="detail-value"><span class="badge badge-done"><i data-lucide="banknote" style="width:14px;height:14px;display:inline-block;vertical-align:middle;margin-right:4px;"></i> Cash (Bayar di Tempat)</span></div>
     </div>
 </div>
 @endsection

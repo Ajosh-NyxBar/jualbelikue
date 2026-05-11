@@ -34,7 +34,7 @@
                         @if($produk->gambar)
                             <img src="{{ asset('storage/' . $produk->gambar) }}" alt="{{ $produk->nama }}" class="product-card-img" loading="lazy">
                         @else
-                            <div class="product-card-img" style="display:flex;align-items:center;justify-content:center;background:var(--color-bg-alt);color:var(--color-text-muted);font-size:2.5rem;">🎂</div>
+                            <div class="product-card-img" style="display:flex;align-items:center;justify-content:center;background:var(--color-bg-alt);color:var(--color-text-muted);"><i data-lucide="cake" style="width:40px;height:40px;"></i></div>
                         @endif
                     </a>
                     <div class="product-card-body">
@@ -55,7 +55,7 @@
         </div>
     @else
         <div class="empty-state">
-            <div class="empty-state-icon">🔍</div>
+            <div class="empty-state-icon"><i data-lucide="search" style="width:48px;height:48px;"></i></div>
             <h3>Produk tidak ditemukan</h3>
             <p>Coba gunakan kata kunci lain atau reset filter.</p>
         </div>

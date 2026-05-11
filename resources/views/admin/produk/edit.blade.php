@@ -6,7 +6,7 @@
 <div class="admin-card">
     <div class="admin-card-header">
         <h3>Edit Produk: {{ $produk->nama }}</h3>
-        <a href="{{ route('admin.produk.index') }}" class="btn btn-secondary btn-sm">← Kembali</a>
+        <a href="{{ route('admin.produk.index') }}" class="btn btn-secondary btn-sm"><i data-lucide="arrow-left" style="width:14px;height:14px;display:inline-block;vertical-align:middle;margin-right:4px;"></i> Kembali</a>
     </div>
     <div class="admin-card-body">
         <form action="{{ route('admin.produk.update', $produk) }}" method="POST" enctype="multipart/form-data" class="admin-form">

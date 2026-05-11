@@ -8,7 +8,7 @@
     <div class="stat-card">
         <div class="stat-card-header">
             <span class="stat-card-label">Total Pesanan</span>
-            <div class="stat-card-icon icon-primary">📋</div>
+            <div class="stat-card-icon icon-primary"><i data-lucide="clipboard-list" style="width:24px;height:24px;"></i></div>
         </div>
         <div class="stat-card-value">{{ number_format($totalPesanan) }}</div>
     </div>
@@ -16,7 +16,7 @@
     <div class="stat-card">
         <div class="stat-card-header">
             <span class="stat-card-label">Total Pendapatan</span>
-            <div class="stat-card-icon icon-success">💰</div>
+            <div class="stat-card-icon icon-success"><i data-lucide="wallet" style="width:24px;height:24px;"></i></div>
         </div>
         <div class="stat-card-value" style="font-size:1.4rem;">Rp {{ number_format($totalPendapatan, 0, ',', '.') }}</div>
     </div>
@@ -24,7 +24,7 @@
     <div class="stat-card">
         <div class="stat-card-header">
             <span class="stat-card-label">Total Produk</span>
-            <div class="stat-card-icon icon-info">🎂</div>
+            <div class="stat-card-icon icon-info"><i data-lucide="cake" style="width:24px;height:24px;"></i></div>
         </div>
         <div class="stat-card-value">{{ number_format($totalProduk) }}</div>
     </div>
@@ -32,7 +32,7 @@
     <div class="stat-card">
         <div class="stat-card-header">
             <span class="stat-card-label">Pesanan Pending</span>
-            <div class="stat-card-icon icon-warning">⏳</div>
+            <div class="stat-card-icon icon-warning"><i data-lucide="hourglass" style="width:24px;height:24px;"></i></div>
         </div>
         <div class="stat-card-value">{{ number_format($pesananPending) }}</div>
     </div>

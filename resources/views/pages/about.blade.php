@@ -27,7 +27,7 @@
             </p>
         </div>
         <div style="background: var(--color-bg-alt); border-radius: var(--radius-xl); padding: 48px; text-align: center;">
-            <div style="font-size: 4rem; margin-bottom: 16px;">🎂</div>
+            <div style="margin-bottom: 16px;"><i data-lucide="cake" style="width:64px;height:64px;color:var(--color-primary);"></i></div>
             <h3 style="color: var(--color-primary); margin-bottom: 8px;">Handcrafted with Love</h3>
             <p style="color: var(--color-text-muted); font-size: 0.9rem;">Setiap kue dibuat dengan tangan oleh pâtissier berpengalaman</p>
         </div>
@@ -41,17 +41,17 @@
 
     <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-bottom: 60px;">
         <div style="background: var(--color-surface); padding: 32px; border-radius: var(--radius-lg); text-align: center; box-shadow: var(--shadow-sm);">
-            <div style="font-size: 2.5rem; margin-bottom: 16px;">✨</div>
+            <div style="margin-bottom: 16px;"><i data-lucide="sparkles" style="width:40px;height:40px;color:var(--color-primary);"></i></div>
             <h4 style="margin-bottom: 8px;">Kualitas Premium</h4>
             <p style="color: var(--color-text-light); font-size: 0.88rem; line-height: 1.7;">Kami hanya menggunakan bahan-bahan terbaik dan berkualitas tinggi untuk setiap produk kami.</p>
         </div>
         <div style="background: var(--color-surface); padding: 32px; border-radius: var(--radius-lg); text-align: center; box-shadow: var(--shadow-sm);">
-            <div style="font-size: 2.5rem; margin-bottom: 16px;">🎨</div>
+            <div style="margin-bottom: 16px;"><i data-lucide="palette" style="width:40px;height:40px;color:var(--color-primary);"></i></div>
             <h4 style="margin-bottom: 8px;">Seni dalam Rasa</h4>
             <p style="color: var(--color-text-light); font-size: 0.88rem; line-height: 1.7;">Setiap kue adalah kanvas bagi kami. Kami memadukan estetika visual dengan rasa yang sempurna.</p>
         </div>
         <div style="background: var(--color-surface); padding: 32px; border-radius: var(--radius-lg); text-align: center; box-shadow: var(--shadow-sm);">
-            <div style="font-size: 2.5rem; margin-bottom: 16px;">💝</div>
+            <div style="margin-bottom: 16px;"><i data-lucide="heart" style="width:40px;height:40px;color:var(--color-primary);"></i></div>
             <h4 style="margin-bottom: 8px;">Dibuat dengan Cinta</h4>
             <p style="color: var(--color-text-light); font-size: 0.88rem; line-height: 1.7;">Setiap pesanan ditangani secara personal dengan perhatian dan dedikasi penuh.</p>
         </div>
@@ -61,7 +61,7 @@
     <div style="background: linear-gradient(135deg, var(--color-secondary-light), var(--color-bg-alt)); border-radius: var(--radius-xl); padding: 48px; text-align: center;">
         <h2 style="margin-bottom: 12px;">Siap Memesan?</h2>
         <p style="color: var(--color-text-light); margin-bottom: 24px;">Jelajahi koleksi kue kami dan temukan yang sempurna untuk momen Anda.</p>
-        <a href="{{ route('produk.index') }}" class="btn btn-primary btn-lg">Lihat Katalog →</a>
+        <a href="{{ route('produk.index') }}" class="btn btn-primary btn-lg">Lihat Katalog <i data-lucide="arrow-right" style="width:14px;height:14px;display:inline-block;vertical-align:middle;margin-left:4px;"></i></a>
     </div>
 </div>
 @endsection

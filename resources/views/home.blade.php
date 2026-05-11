@@ -31,7 +31,7 @@
                         @if($produk->gambar)
                             <img src="{{ asset('storage/' . $produk->gambar) }}" alt="{{ $produk->nama }}" class="product-card-img" loading="lazy">
                         @else
-                            <div class="product-card-img" style="display:flex;align-items:center;justify-content:center;background:var(--color-bg-alt);color:var(--color-text-muted);font-size:2.5rem;">🎂</div>
+                            <div class="product-card-img" style="display:flex;align-items:center;justify-content:center;background:var(--color-bg-alt);color:var(--color-text-muted);"><i data-lucide="cake" style="width:40px;height:40px;"></i></div>
                         @endif
                     </a>
                     <div class="product-card-body">
@@ -48,12 +48,12 @@
 
         @if($produks->count() >= 6)
             <div class="text-center">
-                <a href="{{ route('produk.index') }}" class="btn btn-secondary">Lihat Semua Produk →</a>
+                <a href="{{ route('produk.index') }}" class="btn btn-secondary">Lihat Semua Produk <i data-lucide="arrow-right" style="width:14px;height:14px;display:inline-block;vertical-align:middle;margin-left:4px;"></i></a>
             </div>
         @endif
     @else
         <div class="empty-state">
-            <div class="empty-state-icon">🎂</div>
+            <div class="empty-state-icon"><i data-lucide="cake" style="width:48px;height:48px;"></i></div>
             <h3>Belum ada produk</h3>
             <p>Produk akan segera tersedia.</p>
         </div>

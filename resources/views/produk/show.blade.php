@@ -19,7 +19,7 @@
             @if($produk->gambar)
                 <img src="{{ asset('storage/' . $produk->gambar) }}" alt="{{ $produk->nama }}" class="product-detail-img">
             @else
-                <div class="product-detail-img" style="display:flex;align-items:center;justify-content:center;background:var(--color-bg-alt);color:var(--color-text-muted);font-size:4rem;min-height:400px;border-radius:var(--radius-lg);">🎂</div>
+                <div class="product-detail-img" style="display:flex;align-items:center;justify-content:center;background:var(--color-bg-alt);color:var(--color-text-muted);min-height:400px;border-radius:var(--radius-lg);"><i data-lucide="cake" style="width:64px;height:64px;"></i></div>
             @endif
         </div>
 
