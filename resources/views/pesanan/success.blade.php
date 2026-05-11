@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Pesanan Berhasil - Patisserie d\'Artiste')
+@section('title', 'Pesanan Berhasil - IMoodCake')
 
 @section('content')
 <div class="success-page">

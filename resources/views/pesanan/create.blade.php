@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Pesan ' . $produk->nama . ' - Patisserie d\'Artiste')
+@section('title', 'Pesan ' . $produk->nama . ' - IMoodCake')
 
 @section('content')
 <div class="container">

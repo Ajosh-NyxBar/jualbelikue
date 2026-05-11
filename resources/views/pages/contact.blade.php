@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', "Kontak Kami - Patisserie d'Artiste")
+@section('title', "Kontak Kami - IMoodCake")
 
 @section('content')
 {{-- Hero Contact --}}
@@ -22,7 +22,7 @@
                     <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--color-secondary-light); display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><i data-lucide="map-pin" style="width:20px;height:20px;"></i></div>
                     <div>
                         <h4 style="margin-bottom: 4px;">Alamat</h4>
-                        <p style="color: var(--color-text-light); font-size: 0.9rem; line-height: 1.6;">Jl. Patisserie No. 123<br>Purwasari, Karawang<br>Jawa Barat 41373</p>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem; line-height: 1.6;">Jl. IMoodCake No. 123<br>Purwasari, Karawang<br>Jawa Barat 41373</p>
                     </div>
                 </div>
 
@@ -38,7 +38,7 @@
                     <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--color-secondary-light); display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><i data-lucide="mail" style="width:20px;height:20px;"></i></div>
                     <div>
                         <h4 style="margin-bottom: 4px;">Email</h4>
-                        <p style="color: var(--color-text-light); font-size: 0.9rem;">info@patisserie-dartiste.com</p>
+                        <p style="color: var(--color-text-light); font-size: 0.9rem;">info@imoodcake.com</p>
                     </div>
                 </div>
 
@@ -91,7 +91,7 @@
     <div style="margin-top: 48px; background: var(--color-bg-alt); border-radius: var(--radius-xl); padding: 60px; text-align: center;">
         <div style="margin-bottom: 12px;"><i data-lucide="map" style="width:48px;height:48px;color:var(--color-primary);"></i></div>
         <h3 style="margin-bottom: 8px;">Lokasi Kami</h3>
-        <p style="color: var(--color-text-muted); font-size: 0.9rem;">Jl. Patisserie No. 123, Purwasari, Karawang, Jawa Barat</p>
+        <p style="color: var(--color-text-muted); font-size: 0.9rem;">Jl. IMoodCake No. 123, Purwasari, Karawang, Jawa Barat</p>
     </div>
 </div>
 

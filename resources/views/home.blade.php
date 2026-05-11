@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', "Patisserie d'Artiste - Handcrafted Sweetness")
+@section('title', "IMoodCake - Handcrafted Sweetness")
 
 @section('content')
 {{-- Hero Section --}}

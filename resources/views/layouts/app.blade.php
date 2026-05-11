@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Patisserie d'Artiste - Handcrafted premium cakes and pastries. Pesan kue artisan berkualitas tinggi untuk momen spesial Anda.">
-    <title>@yield('title', "Patisserie d'Artiste")</title>
+    <meta name="description" content="IMoodCake - Handcrafted premium cakes and pastries. Pesan kue artisan berkualitas tinggi untuk momen spesial Anda.">
+    <title>@yield('title', "IMoodCake")</title>
     <link rel="stylesheet" href="{{ asset('css/app.css') }}">
     <script src="https://unpkg.com/lucide@latest"></script>
     @stack('styles')
@@ -13,7 +13,7 @@
     {{-- Navbar --}}
     <nav class="navbar" id="navbar">
         <div class="container">
-            <a href="{{ route('home') }}" class="navbar-brand">Patisserie d'Artiste</a>
+            <a href="{{ route('home') }}" class="navbar-brand">IMoodCake</a>
 
             <button class="navbar-toggle" onclick="toggleNav()" aria-label="Toggle navigation"><i data-lucide="menu"></i></button>
 
@@ -47,7 +47,7 @@
     {{-- Footer --}}
     <footer class="footer">
         <div class="container">
-            <span class="footer-brand">Patisserie d'Artiste</span>
+            <span class="footer-brand">IMoodCake</span>
             <ul class="footer-links">
                 <li><a href="#">Privacy Policy</a></li>
                 <li><a href="#">Terms of Service</a></li>

@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Katalog Produk - Patisserie d\'Artiste')
+@section('title', 'Katalog Produk - IMoodCake')
 
 @section('content')
 <div class="container" style="padding: 40px 24px 60px;">
