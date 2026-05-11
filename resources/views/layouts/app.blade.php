@@ -6,6 +6,7 @@
     <meta name="description" content="Patisserie d'Artiste - Handcrafted premium cakes and pastries. Pesan kue artisan berkualitas tinggi untuk momen spesial Anda.">
     <title>@yield('title', "Patisserie d'Artiste")</title>
     <link rel="stylesheet" href="{{ asset('css/app.css') }}">
+    <script src="https://unpkg.com/lucide@latest"></script>
     @stack('styles')
 </head>
 <body>
@@ -14,7 +15,7 @@
         <div class="container">
             <a href="{{ route('home') }}" class="navbar-brand">Patisserie d'Artiste</a>
 
-            <button class="navbar-toggle" onclick="toggleNav()" aria-label="Toggle navigation">☰</button>
+            <button class="navbar-toggle" onclick="toggleNav()" aria-label="Toggle navigation"><i data-lucide="menu"></i></button>
 
             <ul class="navbar-nav" id="navbarNav">
                 <li><a href="{{ route('home') }}" class="{{ request()->routeIs('home') ? 'active' : '' }}">Beranda</a></li>
@@ -28,13 +29,13 @@
     {{-- Flash Messages --}}
     @if(session('success'))
         <div class="container mt-2">
-            <div class="alert alert-success">✓ {{ session('success') }}</div>
+            <div class="alert alert-success"><i data-lucide="check" style="width:16px;height:16px;display:inline-block;vertical-align:middle;margin-right:6px;"></i>{{ session('success') }}</div>
         </div>
     @endif
 
     @if(session('error'))
         <div class="container mt-2">
-            <div class="alert alert-danger">✕ {{ session('error') }}</div>
+            <div class="alert alert-danger"><i data-lucide="x" style="width:16px;height:16px;display:inline-block;vertical-align:middle;margin-right:6px;"></i>{{ session('error') }}</div>
         </div>
     @endif
 
@@ -74,6 +75,46 @@
             });
         });
     </script>
+    {{-- Custom Modal --}}
+    <div class="custom-modal-overlay" id="customModal">
+        <div class="custom-modal">
+            <div class="custom-modal-icon" id="customModalIcon"></div>
+            <h3 class="custom-modal-title" id="customModalTitle"></h3>
+            <p class="custom-modal-message" id="customModalMessage"></p>
+            <div class="custom-modal-actions">
+                <button class="btn btn-primary custom-modal-btn" onclick="closeModal()">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showModal(title, message, type) {
+            var iconMap = {
+                error: 'alert-circle',
+                success: 'check-circle',
+                info: 'info'
+            };
+            var colorMap = {
+                error: 'var(--color-danger)',
+                success: 'var(--color-success)',
+                info: 'var(--color-primary)'
+            };
+            var t = type || 'info';
+            document.getElementById('customModalIcon').innerHTML = '<i data-lucide="' + (iconMap[t] || 'info') + '" style="width:36px;height:36px;color:' + (colorMap[t] || colorMap.info) + ';"></i>';
+            document.getElementById('customModalTitle').textContent = title;
+            document.getElementById('customModalMessage').textContent = message;
+            document.getElementById('customModal').classList.add('active');
+            lucide.createIcons();
+        }
+        function closeModal() {
+            document.getElementById('customModal').classList.remove('active');
+        }
+        document.getElementById('customModal').addEventListener('click', function(e) {
+            if (e.target === this) closeModal();
+        });
+    </script>
+
     @stack('scripts')
+    <script>lucide.createIcons();</script>
 </body>
 </html>

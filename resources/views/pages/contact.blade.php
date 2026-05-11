@@ -19,7 +19,7 @@
 
             <div style="margin-bottom: 28px;">
                 <div style="display: flex; align-items: flex-start; gap: 16px; margin-bottom: 24px;">
-                    <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--color-secondary-light); display: flex; align-items: center; justify-content: center; font-size: 1.3rem; flex-shrink: 0;">📍</div>
+                    <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--color-secondary-light); display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><i data-lucide="map-pin" style="width:20px;height:20px;"></i></div>
                     <div>
                         <h4 style="margin-bottom: 4px;">Alamat</h4>
                         <p style="color: var(--color-text-light); font-size: 0.9rem; line-height: 1.6;">Jl. Patisserie No. 123<br>Purwasari, Karawang<br>Jawa Barat 41373</p>
@@ -27,7 +27,7 @@
                 </div>
 
                 <div style="display: flex; align-items: flex-start; gap: 16px; margin-bottom: 24px;">
-                    <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--color-secondary-light); display: flex; align-items: center; justify-content: center; font-size: 1.3rem; flex-shrink: 0;">📞</div>
+                    <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--color-secondary-light); display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><i data-lucide="phone" style="width:20px;height:20px;"></i></div>
                     <div>
                         <h4 style="margin-bottom: 4px;">Telepon / WhatsApp</h4>
                         <p style="color: var(--color-text-light); font-size: 0.9rem;">0813-9817-0368</p>
@@ -35,7 +35,7 @@
                 </div>
 
                 <div style="display: flex; align-items: flex-start; gap: 16px; margin-bottom: 24px;">
-                    <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--color-secondary-light); display: flex; align-items: center; justify-content: center; font-size: 1.3rem; flex-shrink: 0;">📧</div>
+                    <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--color-secondary-light); display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><i data-lucide="mail" style="width:20px;height:20px;"></i></div>
                     <div>
                         <h4 style="margin-bottom: 4px;">Email</h4>
                         <p style="color: var(--color-text-light); font-size: 0.9rem;">info@patisserie-dartiste.com</p>
@@ -43,7 +43,7 @@
                 </div>
 
                 <div style="display: flex; align-items: flex-start; gap: 16px;">
-                    <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--color-secondary-light); display: flex; align-items: center; justify-content: center; font-size: 1.3rem; flex-shrink: 0;">🕐</div>
+                    <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--color-secondary-light); display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><i data-lucide="clock" style="width:20px;height:20px;"></i></div>
                     <div>
                         <h4 style="margin-bottom: 4px;">Jam Operasional</h4>
                         <p style="color: var(--color-text-light); font-size: 0.9rem; line-height: 1.6;">
@@ -81,7 +81,7 @@
                         <textarea id="contact_pesan" class="form-control" rows="4" placeholder="Tulis pesan Anda di sini..." required></textarea>
                     </div>
 
-                    <button type="submit" class="btn btn-primary btn-lg btn-block">Kirim Pesan →</button>
+                    <button type="submit" class="btn btn-primary btn-lg btn-block">Kirim Pesan <i data-lucide="send" style="width:14px;height:14px;display:inline-block;vertical-align:middle;margin-left:4px;"></i></button>
                 </form>
             </div>
         </div>
@@ -89,7 +89,7 @@
 
     {{-- Map Placeholder --}}
     <div style="margin-top: 48px; background: var(--color-bg-alt); border-radius: var(--radius-xl); padding: 60px; text-align: center;">
-        <div style="font-size: 3rem; margin-bottom: 12px;">🗺️</div>
+        <div style="margin-bottom: 12px;"><i data-lucide="map" style="width:48px;height:48px;color:var(--color-primary);"></i></div>
         <h3 style="margin-bottom: 8px;">Lokasi Kami</h3>
         <p style="color: var(--color-text-muted); font-size: 0.9rem;">Jl. Patisserie No. 123, Purwasari, Karawang, Jawa Barat</p>
     </div>
@@ -99,7 +99,7 @@
 <script>
     document.getElementById('contactForm').addEventListener('submit', function(e) {
         e.preventDefault();
-        alert('Terima kasih! Pesan Anda telah terkirim. Kami akan segera menghubungi Anda.');
+        showModal('Pesan Terkirim', 'Terima kasih! Pesan Anda telah terkirim. Kami akan segera menghubungi Anda.', 'success');
         this.reset();
     });
 </script>

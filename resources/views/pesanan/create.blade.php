@@ -19,7 +19,7 @@
                     @if($produk->gambar)
                         <img src="{{ asset('storage/' . $produk->gambar) }}" alt="{{ $produk->nama }}" style="width:48px;height:48px;border-radius:8px;object-fit:cover;">
                     @else
-                        <div style="width:48px;height:48px;border-radius:8px;background:var(--color-secondary-light);display:flex;align-items:center;justify-content:center;font-size:1.3rem;">🎂</div>
+                        <div style="width:48px;height:48px;border-radius:8px;background:var(--color-secondary-light);display:flex;align-items:center;justify-content:center;"><i data-lucide="cake" style="width:20px;height:20px;"></i></div>
                     @endif
                     <div>
                         <strong style="font-size:0.9rem;">{{ $produk->nama }}</strong>
@@ -86,7 +86,7 @@
                     <span style="font-family:var(--font-heading);font-size:1.2rem;font-weight:700;color:var(--color-primary);" id="totalEstimate">{{ $produk->harga_formatted }}</span>
                 </div>
 
-                <button type="submit" class="btn btn-primary btn-lg btn-block">Kirim Pesanan →</button>
+                <button type="submit" class="btn btn-primary btn-lg btn-block">Kirim Pesanan <i data-lucide="arrow-right" style="width:14px;height:14px;display:inline-block;vertical-align:middle;margin-left:4px;"></i></button>
             </form>
         </div>
 
@@ -95,7 +95,7 @@
             @if($produk->gambar)
                 <img src="{{ asset('storage/' . $produk->gambar) }}" alt="{{ $produk->nama }}" class="order-visual-img">
             @else
-                <div class="order-visual-img" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg, var(--color-secondary-light), var(--color-bg-alt));font-size:5rem;">🎂</div>
+                <div class="order-visual-img" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg, var(--color-secondary-light), var(--color-bg-alt));"><i data-lucide="cake" style="width:80px;height:80px;color:var(--color-text-muted);"></i></div>
             @endif
             <div class="order-visual-overlay">
                 <h2>Setiap gigitan adalah mahakarya.</h2>
@@ -129,7 +129,7 @@
         const noHp = document.getElementById('no_hp').value;
         if (!/^0[0-9]{8,13}$/.test(noHp)) {
             e.preventDefault();
-            alert('Nomor HP tidak valid. Contoh: 081234567890');
+            showModal('Nomor HP Tidak Valid', 'Format nomor HP salah. Gunakan format yang benar, contoh: 081234567890', 'error');
             return false;
         }
     });

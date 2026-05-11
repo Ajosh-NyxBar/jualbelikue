@@ -35,7 +35,7 @@
                                 @if($produk->gambar)
                                     <img src="{{ asset('storage/' . $produk->gambar) }}" alt="{{ $produk->nama }}" class="product-thumb">
                                 @else
-                                    <div class="product-thumb" style="display:flex;align-items:center;justify-content:center;background:var(--color-bg-alt);font-size:1.2rem;">🎂</div>
+                                    <div class="product-thumb" style="display:flex;align-items:center;justify-content:center;background:var(--color-bg-alt);"><i data-lucide="cake" style="width:20px;height:20px;"></i></div>
                                 @endif
                             </td>
                             <td><strong>{{ $produk->nama }}</strong></td>
@@ -52,10 +52,10 @@
                             <td>
                                 <div class="actions-group">
                                     <a href="{{ route('admin.produk.edit', $produk) }}" class="btn btn-secondary btn-sm">Edit</a>
-                                    <form action="{{ route('admin.produk.destroy', $produk) }}" method="POST" onsubmit="return confirm('Yakin hapus produk ini?');">
+                                    <form action="{{ route('admin.produk.destroy', $produk) }}" method="POST" class="delete-form">
                                         @csrf
                                         @method('DELETE')
-                                        <button type="submit" class="btn btn-danger btn-sm">Hapus</button>
+                                        <button type="button" class="btn btn-danger btn-sm" onclick="showConfirm('Hapus Produk', 'Yakin ingin menghapus produk ini? Tindakan ini tidak bisa dibatalkan.', function(){ this.closest('.delete-form').submit(); }.bind(this))">Hapus</button>
                                     </form>
                                 </div>
                             </td>

@@ -75,20 +75,20 @@
                                     @csrf
                                     @method('PATCH')
                                     <select name="status" class="status-select" onchange="this.form.submit()">
-                                        <option value="pending" {{ $pesanan->status == 'pending' ? 'selected' : '' }}>⏳ Pending</option>
-                                        <option value="diproses" {{ $pesanan->status == 'diproses' ? 'selected' : '' }}>🔄 Diproses</option>
-                                        <option value="selesai" {{ $pesanan->status == 'selesai' ? 'selected' : '' }}>✅ Selesai</option>
-                                        <option value="dibatalkan" {{ $pesanan->status == 'dibatalkan' ? 'selected' : '' }}>❌ Dibatalkan</option>
+                                        <option value="pending" {{ $pesanan->status == 'pending' ? 'selected' : '' }}>Pending</option>
+                                        <option value="diproses" {{ $pesanan->status == 'diproses' ? 'selected' : '' }}>Diproses</option>
+                                        <option value="selesai" {{ $pesanan->status == 'selesai' ? 'selected' : '' }}>Selesai</option>
+                                        <option value="dibatalkan" {{ $pesanan->status == 'dibatalkan' ? 'selected' : '' }}>Dibatalkan</option>
                                     </select>
                                 </form>
                             </td>
                             <td>
                                 <div class="actions-group">
                                     <a href="{{ route('admin.pesanan.show', $pesanan) }}" class="btn btn-secondary btn-sm">Detail</a>
-                                    <form action="{{ route('admin.pesanan.destroy', $pesanan) }}" method="POST" onsubmit="return confirm('Yakin hapus pesanan ini?');">
+                                    <form action="{{ route('admin.pesanan.destroy', $pesanan) }}" method="POST" class="delete-form">
                                         @csrf
                                         @method('DELETE')
-                                        <button type="submit" class="btn btn-danger btn-sm">Hapus</button>
+                                        <button type="button" class="btn btn-danger btn-sm" onclick="showConfirm('Hapus Pesanan', 'Yakin ingin menghapus pesanan ini? Tindakan ini tidak bisa dibatalkan.', function(){ this.closest('.delete-form').submit(); }.bind(this))">Hapus</button>
                                     </form>
                                 </div>
                             </td>
